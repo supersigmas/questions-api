@@ -165,7 +165,8 @@ limiter = Limiter(
     storage_uri="memory://",
 )
 
-start_background_poller()
+if os.environ.get("ENRICHMENT_ENABLED", "1") != "0":
+    start_background_poller()
 
 
 @app.after_request

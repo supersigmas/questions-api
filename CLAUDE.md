@@ -22,7 +22,7 @@ The Dockerfile uses gunicorn in production (`CMD exec gunicorn --bind :$PORT ...
 
 ## Environment
 
-`app.py` and `enrichment.py` load `.env`. The enrichment poller requires `AZURE_OPENAI_ENDPOINT`, `AZURE_OPENAI_API_KEY`, `AZURE_OPENAI_DEPLOYMENT`. Optional: `PROMPT_VARIANT` (0–3, default 0), `DEDUP_THRESHOLD` (default 0.92). `.env` is gitignored.
+`app.py` and `enrichment.py` load `.env`. The enrichment poller requires `AZURE_OPENAI_ENDPOINT`, `AZURE_OPENAI_API_KEY`, `AZURE_OPENAI_DEPLOYMENT`. Optional: `ENRICHMENT_ENABLED=0` skips starting the poller entirely (default on), `PROMPT_VARIANT` (0–3, default 0), `DEDUP_THRESHOLD` (default 0.92). `.env` is gitignored.
 
 ## Testing the API
 
