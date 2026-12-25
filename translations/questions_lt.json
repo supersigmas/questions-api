@@ -73582,6 +73582,1071 @@
       "difficulty": "normal",
       "points": 800,
       "language": "lt"
+    },
+    {
+      "id": "4942180ccf074f541498451c5050a36a",
+      "question": "Kokios spalvos kostiumu šiandien dažniausiai vaizduojamas Kalėdų Senelis?",
+      "answers": [
+        "raudonos",
+        "raudona"
+      ],
+      "wrong_answers": [
+        "žalios",
+        "mėlynos",
+        "geltonos"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "7c31a109ab6e1df03ee3af11d2f438d0",
+      "question": "Kokia daržovė tradiciškai naudojama sniego senio nosiai?",
+      "answers": [
+        "morka",
+        "morkos"
+      ],
+      "wrong_answers": [
+        "agurkas",
+        "bulvė",
+        "svogūnas"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "a3345278977b9c4b7f4b42343a94dec9",
+      "question": "Kokie gyvūnai tempia Santa Klauso roges?",
+      "answers": [
+        "šiaurės elniai",
+        "siaures elniai",
+        "elniai"
+      ],
+      "wrong_answers": [
+        "arkliai",
+        "haskiai",
+        "kupranugariai"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "79bb886bc0635dd0e1057f14c2621eb5",
+      "question": "Kurią gruodžio dieną švenčiama pirmoji Kalėdų diena?",
+      "answers": [
+        "gruodžio 25",
+        "gruodzio 25",
+        "25",
+        "gruodžio 25 d.",
+        "gruodzio 25 d.",
+        "gruodžio 25-ąją",
+        "gruodzio 25-aja"
+      ],
+      "wrong_answers": [
+        "gruodžio 6",
+        "gruodžio 13",
+        "gruodžio 31"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "878635bfe8ccf533f6e19b5f9fe32cb4",
+      "question": "Kaip vadinama paskutinė metų diena, kai laukiama Naujųjų?",
+      "answers": [
+        "senųjų metų diena",
+        "senuju metu diena",
+        "naujųjų metų išvakarės",
+        "naujuju metu isvakares",
+        "senieji metai"
+      ],
+      "wrong_answers": [
+        "kūčios",
+        "užgavėnės",
+        "helovinas"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "9f61b73fb1d8ab65d6622eaa7c6fba3e",
+      "question": "Kiek naktų trunka Chanukos šventė?",
+      "answers": [
+        "8"
+      ],
+      "wrong_answers": [
+        "7",
+        "10",
+        "12"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "f3558417c8866490bea1b3a2395aedf5",
+      "question": "Kas žiemą krinta iš debesų minkštomis baltomis snaigėmis?",
+      "answers": [
+        "sniegas"
+      ],
+      "wrong_answers": [
+        "kruša",
+        "rasa",
+        "rūkas"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "551171faa7493dc81d82098d781d328a",
+      "question": "Kiek spindulių paprastai turi snaigė?",
+      "answers": [
+        "6"
+      ],
+      "wrong_answers": [
+        "4",
+        "5",
+        "8"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "dd999dd63cf06ecfd86df86f2ab4feaf",
+      "question": "Po kokiu augalu per Kalėdas įprasta bučiuotis?",
+      "answers": [
+        "amalu",
+        "amalas"
+      ],
+      "wrong_answers": [
+        "bugieniu",
+        "gebene",
+        "paparčiu"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "c43a293e103821b6313792f2649f7ee3",
+      "question": "Koks papuošimas dažnai puikuojasi pačioje kalėdinės eglutės viršūnėje?",
+      "answers": [
+        "žvaigždė",
+        "zvaigzde",
+        "žvaigždutė",
+        "zvaigzdute"
+      ],
+      "wrong_answers": [
+        "pasaga",
+        "moliūgas",
+        "laikrodis"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "eabd9c6d31cd1a8f702c901684e25137",
+      "question": "Kokios spalvos yra elnio Rudolfo švytinti nosis?",
+      "answers": [
+        "raudonos",
+        "raudona"
+      ],
+      "wrong_answers": [
+        "mėlynos",
+        "žalios",
+        "violetinės"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "39e1dedcd7e23f88a6c10496e6afbe3e",
+      "question": "Kuriame filme mažasis Kevinas per Kalėdas gina namus nuo dviejų įsilaužėlių?",
+      "answers": [
+        "vienas namuose"
+      ],
+      "wrong_answers": [
+        "elfas",
+        "poliarinis ekspresas",
+        "kalėdinis žaislas"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "ecca992bed813724c728418e451173a6",
+      "question": "Koks bambantis žalias veikėjas bando pavogti Kalėdas?",
+      "answers": [
+        "grinčas",
+        "grincas"
+      ],
+      "wrong_answers": [
+        "šrekas",
+        "joda",
+        "halkas"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "c3fc78c7a1c58b56eea661997878b02b",
+      "question": "Prie kiek laipsnių Celsijaus paprastai užšąla grynas vanduo?",
+      "answers": [
+        "0"
+      ],
+      "wrong_answers": [
+        "-10",
+        "10",
+        "32"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "ae5eb2994275b7cd651d403a2a5f2c51",
+      "question": "Kuris iš šių gyvūnų miega žiemos miegu?",
+      "answers": [
+        "ežys",
+        "ezys",
+        "ežiukas",
+        "eziukas"
+      ],
+      "wrong_answers": [
+        "šiaurės elnias",
+        "pingvinas",
+        "vilkas"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "c4f7c8078b6450aef4a3b1b83bcb4898",
+      "question": "Ką vaikai pagal anglosaksų tradiciją pakabina prie židinio, kad ten atsirastų dovanų?",
+      "answers": [
+        "kojines",
+        "kojinę",
+        "kojine",
+        "kojinės"
+      ],
+      "wrong_answers": [
+        "kepures",
+        "šalikus",
+        "pirštines"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "50a42363df56337ce095c0ec4e0e6c62",
+      "question": "Ką reikia apsiauti norint čiuožti užšalusiu tvenkiniu?",
+      "answers": [
+        "pačiūžas",
+        "paciuzas",
+        "pačiūžos",
+        "paciuzos"
+      ],
+      "wrong_answers": [
+        "slidės",
+        "sniegbačius",
+        "sandalus"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "7c2397e95385d7c948213925301fe90a",
+      "question": "Kas daugelyje Naujųjų metų švenčių vidurnaktį nušviečia dangų?",
+      "answers": [
+        "fejerverkai",
+        "fejerverkas",
+        "saliutas"
+      ],
+      "wrong_answers": [
+        "vaivorykštės",
+        "aitvarai",
+        "meteorologiniai balionai"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "b88139aba5c0e4bab615b849560ea90b",
+      "question": "Koks metų laikas Šiaurės pusrutulyje prasideda gruodį?",
+      "answers": [
+        "žiema",
+        "ziema"
+      ],
+      "wrong_answers": [
+        "pavasaris",
+        "vasara",
+        "ruduo"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "d567fbaaf69f9d589ae8ed1fc3066ce8",
+      "question": "Į kokią abėcėlės raidę panaši ledinukinė lazdelė su užlenktu galu?",
+      "answers": [
+        "j"
+      ],
+      "wrong_answers": [
+        "o",
+        "x",
+        "t"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "ffeeb70906fd70a5e989a6530dac4b21",
+      "question": "Kaip vadinamas kupolo formos namelis iš sniego blokų?",
+      "answers": [
+        "iglu",
+        "iglu namelis"
+      ],
+      "wrong_answers": [
+        "vigvamas",
+        "jurta",
+        "rąstinė trobelė"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "660c1f92d7675409c0e091e3faf55db3",
+      "question": "Kurį mėnesį pagal Grigaliaus kalendorių švenčiami Naujieji metai?",
+      "answers": [
+        "sausį",
+        "sausi",
+        "sausis"
+      ],
+      "wrong_answers": [
+        "gruodį",
+        "vasarį",
+        "kovą"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "aa293ba17cba47e56a74a0b66251eade",
+      "question": "Koks prieskonis parduodamas susuktos medžio žievės lazdelėmis ir dažnai dedamas į karštus žiemos gėrimus?",
+      "answers": [
+        "cinamonas"
+      ],
+      "wrong_answers": [
+        "muskatas",
+        "šafranas",
+        "juodieji pipirai"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "f8d21d763d9f05a2f6b78eda422d9fe1",
+      "question": "Ant ko dažniausiai sėdama norint nučiuožti nuo snieguoto kalno?",
+      "answers": [
+        "rogutės",
+        "rogutes",
+        "rogės",
+        "roges",
+        "rogučių",
+        "roguciu",
+        "rogių",
+        "rogiu"
+      ],
+      "wrong_answers": [
+        "riedlentė",
+        "banglentė",
+        "baidarė"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "lt"
+    },
+    {
+      "id": "19b6922f82f719b210cd1a8f4581639d",
+      "question": "Kuri šalis laikoma kalėdinės eglutės tradicijos pradininke?",
+      "answers": [
+        "vokietija"
+      ],
+      "wrong_answers": [
+        "prancūzija",
+        "norvegija",
+        "italija"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "274c4e0c4d20c7bc510051458df54b2c",
+      "question": "Kuriame Suomijos mieste galima aplankyti garsųjį Santa Klauso kaimą?",
+      "answers": [
+        "rovaniemyje",
+        "rovaniemis",
+        "rovaniemi"
+      ],
+      "wrong_answers": [
+        "helsinkyje",
+        "tamperėje",
+        "turku"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "78bab5893dc5cc122235a324081a48b5",
+      "question": "Kuri šalis kasmet padovanoja Londonui eglę Trafalgaro aikštėje?",
+      "answers": [
+        "norvegija"
+      ],
+      "wrong_answers": [
+        "švedija",
+        "suomija",
+        "kanada"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "6a49ec9e78b860935f0000fc26c868dc",
+      "question": "Kurioje šalyje pirmą kartą atlikta giesmė „Tyli naktis“?",
+      "answers": [
+        "austrijoje",
+        "austrija"
+      ],
+      "wrong_answers": [
+        "lietuvoje",
+        "prancūzijoje",
+        "italijoje"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "6a5ad5b499358d1322b9e79ae506d701",
+      "question": "Kiek žvakių laikiklių turi Chanukos žvakidė (chanukija)?",
+      "answers": [
+        "9"
+      ],
+      "wrong_answers": [
+        "6",
+        "7",
+        "12"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "4080c6af82172126ff2e0d052cbbcffd",
+      "question": "Kaip vadinamas sukutis, kuriuo žaidžiama per Chanuką?",
+      "answers": [
+        "dreidelis",
+        "dreidel",
+        "sevivonas"
+      ],
+      "wrong_answers": [
+        "jojo",
+        "diabolo",
+        "kendama"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "cbafeeed98337b9de42b0528e4871cc4",
+      "question": "Kokie kepti tarkuotų bulvių blyneliai mėgstami per Chanuką?",
+      "answers": [
+        "latkės",
+        "latkes"
+      ],
+      "wrong_answers": [
+        "koldūnai",
+        "čiurai",
+        "falafeliai"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "b2fcd534ee7b5ab0aa5ca815a9d5218a",
+      "question": "Kokių vaisių po dvylika ispanai suvalgo Naujųjų metų vidurnaktį?",
+      "answers": [
+        "vynuogių",
+        "vynuogiu",
+        "vynuogės",
+        "vynuoges",
+        "vynuogę",
+        "vynuoge"
+      ],
+      "wrong_answers": [
+        "vyšnių",
+        "braškių",
+        "figų"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "0b5f50df2f7c1594cef96965d7b59f49",
+      "question": "Koks greitasis maistas tapo populiariu Kalėdų patiekalu Japonijoje?",
+      "answers": [
+        "kepta vištiena",
+        "kepta vistiena",
+        "vištiena",
+        "vistiena",
+        "kfc"
+      ],
+      "wrong_answers": [
+        "mėsainiai",
+        "pica",
+        "dešrainiai"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "d4212d9234550fbcbe02f2f3ff0bd1e5",
+      "question": "Koks aukštas saldus kalėdinis pyragas kilęs iš Milano?",
+      "answers": [
+        "panetonė",
+        "panetone",
+        "panettone"
+      ],
+      "wrong_answers": [
+        "fokača",
+        "čiabata",
+        "tiramisu"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "32467a1f98609f136b9f94f06a1bd845",
+      "question": "Kaip vadinamas tradicinis vokiškas kalėdinis pyragas su džiovintais vaisiais?",
+      "answers": [
+        "štolenas",
+        "stolenas",
+        "stollen"
+      ],
+      "wrong_answers": [
+        "riestainis",
+        "štrudelis",
+        "pumpernikelis"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "1d379f27433124035226d287a584c3ec",
+      "question": "Kas parašė apysaką „Kalėdų giesmė“?",
+      "answers": [
+        "čarlzas dikensas",
+        "carlzas dikensas",
+        "dikensas",
+        "charles dickens"
+      ],
+      "wrong_answers": [
+        "markas tvenas",
+        "džeinė ostin",
+        "oskaras vaildas"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "c6c5ad69da67b00f6955558d793aeab4",
+      "question": "Kuo vardu šykštuolis iš „Kalėdų giesmės“?",
+      "answers": [
+        "ebenizeris skrudžas",
+        "ebenizeris skrudzas",
+        "skrudžas",
+        "skrudzas",
+        "ebenezer scrooge"
+      ],
+      "wrong_answers": [
+        "oliveris tvistas",
+        "bobas kračitas",
+        "deividas koperfildas"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "89bb7f663bc4911c61546f6938cb44b6",
+      "question": "Kuris duetas išleido dainą „Last Christmas“?",
+      "answers": [
+        "wham!",
+        "wham"
+      ],
+      "wrong_answers": [
+        "pet shop boys",
+        "eurythmics",
+        "modern talking"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "aba228a0e153f87263beaf77f85bdf11",
+      "question": "Kas atlieka hitą „All I Want for Christmas Is You“?",
+      "answers": [
+        "mariah carey",
+        "mariah",
+        "carey"
+      ],
+      "wrong_answers": [
+        "whitney houston",
+        "celine dion",
+        "madonna"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "887307517ca745436daee342e1a747d1",
+      "question": "Kurio Čaikovskio baleto veiksmas vyksta Kūčių vakarą?",
+      "answers": [
+        "spragtukas"
+      ],
+      "wrong_answers": [
+        "gulbių ežeras",
+        "miegančioji gražuolė",
+        "žizel"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "40253867210f03bb546f0bd4f9daf59b",
+      "question": "Kuo vardu linksmasis sniego senis Disnėjaus filme „Ledo šalis“?",
+      "answers": [
+        "olafas",
+        "olaf"
+      ],
+      "wrong_answers": [
+        "svenas",
+        "kristofas",
+        "hansas"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "8d174261b8a165c4e7e67de8408c1106",
+      "question": "Kurioje iš šių šalių Kalėdos švenčiamos vasarą?",
+      "answers": [
+        "australijoje",
+        "australija"
+      ],
+      "wrong_answers": [
+        "kanadoje",
+        "japonijoje",
+        "švedijoje"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "c6e19018155202a036882639bb675457",
+      "question": "Kurį mėnesį Šiaurės pusrutulyje būna trumpiausia metų diena?",
+      "answers": [
+        "gruodį",
+        "gruodi",
+        "gruodis"
+      ],
+      "wrong_answers": [
+        "lapkritį",
+        "sausį",
+        "vasarį"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "677314f963be4e23b7fd0ef24fd6e623",
+      "question": "Kuriame mieste per Naujuosius metus Times aikštėje leidžiasi garsusis rutulys?",
+      "answers": [
+        "niujorke",
+        "niujorkas",
+        "new york"
+      ],
+      "wrong_answers": [
+        "las vegase",
+        "čikagoje",
+        "bostone"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "9934d82ff6a7bcf1a41be92faf11608e",
+      "question": "Kokia škotų daina dažnai dainuojama Naujųjų metų vidurnaktį?",
+      "answers": [
+        "auld lang syne"
+      ],
+      "wrong_answers": [
+        "scotland the brave",
+        "danny boy",
+        "greensleeves"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "069f3009ed4e9577ba2e751895e4ce9c",
+      "question": "Kiek patiekalų tradiciškai dedama ant lietuviško Kūčių stalo?",
+      "answers": [
+        "12"
+      ],
+      "wrong_answers": [
+        "7",
+        "9",
+        "15"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "94c5aca4622ebac57273385e37593a93",
+      "question": "Kurioje žiemos sporto šakoje ledas šluojamas šluotelėmis?",
+      "answers": [
+        "kerlinge",
+        "akmenslydyje",
+        "kerlingas",
+        "akmenslydis"
+      ],
+      "wrong_answers": [
+        "biatlone",
+        "rogučių sporte",
+        "skeletone"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "d80f5b0e7a218748820ee2ee13baaf05",
+      "question": "Kurio iš šių gyvūnų kailis žiemą pabąla?",
+      "answers": [
+        "poliarinės lapės",
+        "poliarines lapes",
+        "poliarinė lapė",
+        "poliarine lape",
+        "arktinė lapė",
+        "arktine lape"
+      ],
+      "wrong_answers": [
+        "rudosios voverės",
+        "barsuko",
+        "rudojo lokio"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "lt"
+    },
+    {
+      "id": "9d0aa48e0e43db74f23af33469fac8dc",
+      "question": "Kiek Kalėdų išdykėlių lanko vaikus pagal islandų tradiciją?",
+      "answers": [
+        "13"
+      ],
+      "wrong_answers": [
+        "3",
+        "7",
+        "24"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "lt"
+    },
+    {
+      "id": "2720631eb3c690d9a8417f29ac46875d",
+      "question": "Kas pagal italų tautosaką Trijų karalių išvakarėse skraido ant šluotos ir dalija dovanas?",
+      "answers": [
+        "befana",
+        "la befana"
+      ],
+      "wrong_answers": [
+        "ragana strega nona",
+        "baba jaga",
+        "perchta"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "lt"
+    },
+    {
+      "id": "c398b0dc2bb1b1fc0d9d6689a623a52e",
+      "question": "Kokia raguota Alpių tautosakos būtybė gąsdina neklaužadas?",
+      "answers": [
+        "krampusas",
+        "krampus"
+      ],
+      "wrong_answers": [
+        "jetis",
+        "trolis",
+        "minotauras"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "lt"
+    },
+    {
+      "id": "834db6d58a7116aa63dc25f639816418",
+      "question": "Kas sukūrė dainą „Jingle Bells“?",
+      "answers": [
+        "james lord pierpont",
+        "james pierpont",
+        "pierpont"
+      ],
+      "wrong_answers": [
+        "stephen foster",
+        "john philip sousa",
+        "scott joplin"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "lt"
+    },
+    {
+      "id": "ced6427d9d3354edb8a8efc819f860c9",
+      "question": "Kas sukūrė dainą „White Christmas“?",
+      "answers": [
+        "irving berlin",
+        "irvingas berlinas",
+        "berlin"
+      ],
+      "wrong_answers": [
+        "cole porter",
+        "george gershwin",
+        "bing crosby"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "lt"
+    },
+    {
+      "id": "97a98910fc3678902f64452618277577",
+      "question": "Kuris Švedijos miestas garsėja milžinišku kalėdiniu ožiu iš šiaudų?",
+      "answers": [
+        "gevlė",
+        "gevle",
+        "gävle",
+        "gavle"
+      ],
+      "wrong_answers": [
+        "upsala",
+        "malmė",
+        "kiruna"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "lt"
+    },
+    {
+      "id": "5acab2c4ac47eaa1efa608c2fe784428",
+      "question": "Kuris Vermonto ūkininkas išgarsėjo fotografuodamas pavienes snaiges?",
+      "answers": [
+        "vilsonas bentlis",
+        "wilson bentley",
+        "bentley"
+      ],
+      "wrong_answers": [
+        "anselas adamsas",
+        "džordžas istmanas",
+        "luji agasis"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "lt"
+    },
+    {
+      "id": "373774fae3307e48e07b1ae3ee99df69",
+      "question": "Kuri iš šių šalių Naujuosius metus sutinka pirmoji?",
+      "answers": [
+        "kiribatis"
+      ],
+      "wrong_answers": [
+        "japonija",
+        "portugalija",
+        "brazilija"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "lt"
+    },
+    {
+      "id": "7abff9b6265f746180884f95b51e6432",
+      "question": "Iš kurios šalies kilusi puansetija, dar vadinama Kalėdų žvaigžde?",
+      "answers": [
+        "meksikos",
+        "meksika"
+      ],
+      "wrong_answers": [
+        "brazilijos",
+        "indijos",
+        "ispanijos"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "lt"
+    },
+    {
+      "id": "66c2dcb7e6ea4da63cde39aaee887866",
+      "question": "Ką reiškia hebrajiškas žodis „Chanuka“?",
+      "answers": [
+        "pašventinimas",
+        "pasventinimas",
+        "atnaujinimas",
+        "dedikacija"
+      ],
+      "wrong_answers": [
+        "šviesa",
+        "stebuklas",
+        "laisvė"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "lt"
+    },
+    {
+      "id": "270c1ad75c5dc87d67b5a4c191d39a17",
+      "question": "Kurioje šalyje Naujųjų metų išvakarės vadinamos „Hogmanay“?",
+      "answers": [
+        "škotijoje",
+        "skotijoje",
+        "škotija",
+        "skotija"
+      ],
+      "wrong_answers": [
+        "airijoje",
+        "velse",
+        "islandijoje"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "lt"
+    },
+    {
+      "id": "061856d920503c3eae54070cb1ac3c28",
+      "question": "Kokius makaronus japonai tradiciškai valgo Naujųjų metų išvakarėse?",
+      "answers": [
+        "soba",
+        "sobos makaronus",
+        "toshikoshi soba"
+      ],
+      "wrong_answers": [
+        "udon",
+        "ramen",
+        "somen"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "lt"
     }
   ]
 }

@@ -73789,6 +73789,1027 @@
       "difficulty": "normal",
       "points": 800,
       "language": "de"
+    },
+    {
+      "id": "4942180ccf074f541498451c5050a36a",
+      "question": "In welcher Farbe wird der Mantel des Weihnachtsmanns heute meist dargestellt?",
+      "answers": [
+        "rot"
+      ],
+      "wrong_answers": [
+        "grün",
+        "blau",
+        "gelb"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "7c31a109ab6e1df03ee3af11d2f438d0",
+      "question": "Welches Gemüse dient traditionell als Nase eines Schneemanns?",
+      "answers": [
+        "karotte",
+        "möhre",
+        "moehre",
+        "mohre",
+        "mohrrübe",
+        "mohrruebe",
+        "mohrrube"
+      ],
+      "wrong_answers": [
+        "gurke",
+        "kartoffel",
+        "zwiebel"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "a3345278977b9c4b7f4b42343a94dec9",
+      "question": "Welche Tiere ziehen den Schlitten des Weihnachtsmanns?",
+      "answers": [
+        "rentiere",
+        "rentier"
+      ],
+      "wrong_answers": [
+        "pferde",
+        "huskys",
+        "kamele"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "79bb886bc0635dd0e1057f14c2621eb5",
+      "question": "An welchem Tag im Dezember ist der erste Weihnachtstag?",
+      "answers": [
+        "25. dezember",
+        "25 dezember",
+        "25.",
+        "25"
+      ],
+      "wrong_answers": [
+        "6. dezember",
+        "13. dezember",
+        "31. dezember"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "878635bfe8ccf533f6e19b5f9fe32cb4",
+      "question": "Wie nennt man den letzten Tag des Jahres?",
+      "answers": [
+        "silvester"
+      ],
+      "wrong_answers": [
+        "heiligabend",
+        "nikolaus",
+        "halloween"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "9f61b73fb1d8ab65d6622eaa7c6fba3e",
+      "question": "Wie viele Nächte dauert Chanukka?",
+      "answers": [
+        "8"
+      ],
+      "wrong_answers": [
+        "7",
+        "10",
+        "12"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "f3558417c8866490bea1b3a2395aedf5",
+      "question": "Was fällt im Winter als weiche weiße Flocken aus den Wolken?",
+      "answers": [
+        "schnee"
+      ],
+      "wrong_answers": [
+        "hagel",
+        "tau",
+        "nebel"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "551171faa7493dc81d82098d781d328a",
+      "question": "Wie viele Arme hat eine typische Schneeflocke?",
+      "answers": [
+        "6"
+      ],
+      "wrong_answers": [
+        "4",
+        "5",
+        "8"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "dd999dd63cf06ecfd86df86f2ab4feaf",
+      "question": "Unter welcher Pflanze küsst man sich traditionell zu Weihnachten?",
+      "answers": [
+        "mistelzweig",
+        "mistel"
+      ],
+      "wrong_answers": [
+        "stechpalme",
+        "efeu",
+        "farn"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "c43a293e103821b6313792f2649f7ee3",
+      "question": "Welcher Schmuck steckt oft ganz oben auf der Spitze des Weihnachtsbaums?",
+      "answers": [
+        "stern",
+        "ein stern"
+      ],
+      "wrong_answers": [
+        "hufeisen",
+        "kürbis",
+        "wecker"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "eabd9c6d31cd1a8f702c901684e25137",
+      "question": "Welche Farbe hat die leuchtende Nase des Rentiers Rudolph?",
+      "answers": [
+        "rot"
+      ],
+      "wrong_answers": [
+        "blau",
+        "grün",
+        "lila"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "39e1dedcd7e23f88a6c10496e6afbe3e",
+      "question": "In welchem Film verteidigt der kleine Kevin an Weihnachten sein Elternhaus gegen zwei Einbrecher?",
+      "answers": [
+        "kevin – allein zu haus",
+        "kevin allein zu haus",
+        "kevin allein zu hause"
+      ],
+      "wrong_answers": [
+        "buddy – der weihnachtself",
+        "der polarexpress",
+        "versprochen ist versprochen"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "ecca992bed813724c728418e451173a6",
+      "question": "Welche mürrische grüne Figur will Weihnachten stehlen?",
+      "answers": [
+        "der grinch",
+        "grinch"
+      ],
+      "wrong_answers": [
+        "shrek",
+        "yoda",
+        "hulk"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "c3fc78c7a1c58b56eea661997878b02b",
+      "question": "Bei wie viel Grad Celsius gefriert reines Wasser normalerweise?",
+      "answers": [
+        "0"
+      ],
+      "wrong_answers": [
+        "-10",
+        "10",
+        "32"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "ae5eb2994275b7cd651d403a2a5f2c51",
+      "question": "Welches dieser Tiere hält Winterschlaf?",
+      "answers": [
+        "igel",
+        "der igel"
+      ],
+      "wrong_answers": [
+        "rentier",
+        "pinguin",
+        "wolf"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "c4f7c8078b6450aef4a3b1b83bcb4898",
+      "question": "Was stellen oder hängen Kinder in Deutschland am Vorabend des Nikolaustags auf, damit es gefüllt wird?",
+      "answers": [
+        "stiefel",
+        "schuhe",
+        "schuh",
+        "strumpf",
+        "socken"
+      ],
+      "wrong_answers": [
+        "hut",
+        "schal",
+        "handschuhe"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "50a42363df56337ce095c0ec4e0e6c62",
+      "question": "Was zieht man an die Füße, um über einen zugefrorenen Teich zu gleiten?",
+      "answers": [
+        "schlittschuhe"
+      ],
+      "wrong_answers": [
+        "skier",
+        "schneeschuhe",
+        "sandalen"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "7c2397e95385d7c948213925301fe90a",
+      "question": "Was erleuchtet an Silvester um Mitternacht vielerorts den Himmel?",
+      "answers": [
+        "feuerwerk",
+        "raketen"
+      ],
+      "wrong_answers": [
+        "regenbogen",
+        "drachen",
+        "wetterballons"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "b88139aba5c0e4bab615b849560ea90b",
+      "question": "Welche Jahreszeit beginnt im Dezember auf der Nordhalbkugel?",
+      "answers": [
+        "winter"
+      ],
+      "wrong_answers": [
+        "frühling",
+        "sommer",
+        "herbst"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "d567fbaaf69f9d589ae8ed1fc3066ce8",
+      "question": "Welchem Buchstaben ähnelt die Form einer Zuckerstange?",
+      "answers": [
+        "j"
+      ],
+      "wrong_answers": [
+        "o",
+        "x",
+        "t"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "ffeeb70906fd70a5e989a6530dac4b21",
+      "question": "Wie heißt ein kuppelförmiges Haus aus Schneeblöcken?",
+      "answers": [
+        "iglu",
+        "ein iglu"
+      ],
+      "wrong_answers": [
+        "tipi",
+        "jurte",
+        "blockhütte"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "660c1f92d7675409c0e091e3faf55db3",
+      "question": "In welchem Monat ist Neujahr im gregorianischen Kalender?",
+      "answers": [
+        "januar",
+        "jänner",
+        "jaenner",
+        "janner"
+      ],
+      "wrong_answers": [
+        "dezember",
+        "februar",
+        "märz"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "aa293ba17cba47e56a74a0b66251eade",
+      "question": "Welches Gewürz wird als gerollte Rindenstange verkauft und aromatisiert oft Glühwein?",
+      "answers": [
+        "zimt",
+        "zimtstange"
+      ],
+      "wrong_answers": [
+        "muskat",
+        "safran",
+        "pfeffer"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "f8d21d763d9f05a2f6b78eda422d9fe1",
+      "question": "Worauf rutscht man normalerweise sitzend einen verschneiten Hügel hinunter?",
+      "answers": [
+        "schlitten",
+        "rodel"
+      ],
+      "wrong_answers": [
+        "skateboard",
+        "surfbrett",
+        "kanu"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "de"
+    },
+    {
+      "id": "19b6922f82f719b210cd1a8f4581639d",
+      "question": "Welches Land gilt als Ursprung der Tradition des Weihnachtsbaums?",
+      "answers": [
+        "deutschland"
+      ],
+      "wrong_answers": [
+        "frankreich",
+        "norwegen",
+        "italien"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "274c4e0c4d20c7bc510051458df54b2c",
+      "question": "In welcher finnischen Stadt kann man das berühmte Weihnachtsmanndorf besuchen?",
+      "answers": [
+        "rovaniemi"
+      ],
+      "wrong_answers": [
+        "helsinki",
+        "tampere",
+        "turku"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "78bab5893dc5cc122235a324081a48b5",
+      "question": "Welches Land schenkt London jedes Jahr den Weihnachtsbaum auf dem Trafalgar Square?",
+      "answers": [
+        "norwegen"
+      ],
+      "wrong_answers": [
+        "schweden",
+        "finnland",
+        "kanada"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "6a49ec9e78b860935f0000fc26c868dc",
+      "question": "In welchem Land wurde das Lied \"Stille Nacht\" zum ersten Mal aufgeführt?",
+      "answers": [
+        "österreich",
+        "oesterreich",
+        "osterreich"
+      ],
+      "wrong_answers": [
+        "deutschland",
+        "schweiz",
+        "liechtenstein"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "6a5ad5b499358d1322b9e79ae506d701",
+      "question": "Wie viele Kerzenhalter hat ein Chanukka-Leuchter (Chanukkia)?",
+      "answers": [
+        "9"
+      ],
+      "wrong_answers": [
+        "6",
+        "7",
+        "12"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "4080c6af82172126ff2e0d052cbbcffd",
+      "question": "Wie heißt der Kreisel, mit dem an Chanukka gespielt wird?",
+      "answers": [
+        "dreidel",
+        "sevivon"
+      ],
+      "wrong_answers": [
+        "jo-jo",
+        "diabolo",
+        "kendama"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "cbafeeed98337b9de42b0528e4871cc4",
+      "question": "Welche frittierten Kartoffelpuffer isst man gern an Chanukka?",
+      "answers": [
+        "latkes",
+        "latke"
+      ],
+      "wrong_answers": [
+        "piroggen",
+        "churros",
+        "falafel"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "b2fcd534ee7b5ab0aa5ca815a9d5218a",
+      "question": "Von welcher Frucht isst man in Spanien an Silvester um Mitternacht zwölf Stück?",
+      "answers": [
+        "weintrauben",
+        "trauben",
+        "traube"
+      ],
+      "wrong_answers": [
+        "kirschen",
+        "erdbeeren",
+        "feigen"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "0b5f50df2f7c1594cef96965d7b59f49",
+      "question": "Welches Fast Food ist in Japan ein beliebtes Weihnachtsessen geworden?",
+      "answers": [
+        "frittiertes hähnchen",
+        "frittiertes haehnchen",
+        "frittiertes hahnchen",
+        "brathähnchen",
+        "brathaehnchen",
+        "brathahnchen",
+        "fried chicken",
+        "kfc"
+      ],
+      "wrong_answers": [
+        "hamburger",
+        "pizza",
+        "hotdogs"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "d4212d9234550fbcbe02f2f3ff0bd1e5",
+      "question": "Welches hohe, süße Weihnachtsgebäck stammt aus Mailand?",
+      "answers": [
+        "panettone"
+      ],
+      "wrong_answers": [
+        "focaccia",
+        "ciabatta",
+        "tiramisu"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "32467a1f98609f136b9f94f06a1bd845",
+      "question": "Wie heißt das traditionelle deutsche Weihnachtsgebäck mit Rosinen in Brotform?",
+      "answers": [
+        "stollen",
+        "christstollen",
+        "christstolle"
+      ],
+      "wrong_answers": [
+        "brezel",
+        "strudel",
+        "pumpernickel"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "1d379f27433124035226d287a584c3ec",
+      "question": "Wer schrieb die Erzählung \"Eine Weihnachtsgeschichte\" (A Christmas Carol)?",
+      "answers": [
+        "charles dickens",
+        "dickens"
+      ],
+      "wrong_answers": [
+        "mark twain",
+        "jane austen",
+        "oscar wilde"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "c6c5ad69da67b00f6955558d793aeab4",
+      "question": "Wie heißt der Geizhals in Dickens' \"Eine Weihnachtsgeschichte\"?",
+      "answers": [
+        "ebenezer scrooge",
+        "scrooge"
+      ],
+      "wrong_answers": [
+        "oliver twist",
+        "bob cratchit",
+        "david copperfield"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "89bb7f663bc4911c61546f6938cb44b6",
+      "question": "Welches Duo veröffentlichte den Hit \"Last Christmas\"?",
+      "answers": [
+        "wham!",
+        "wham"
+      ],
+      "wrong_answers": [
+        "pet shop boys",
+        "eurythmics",
+        "modern talking"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "aba228a0e153f87263beaf77f85bdf11",
+      "question": "Wer singt den Hit \"All I Want for Christmas Is You\"?",
+      "answers": [
+        "mariah carey",
+        "carey"
+      ],
+      "wrong_answers": [
+        "whitney houston",
+        "celine dion",
+        "madonna"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "887307517ca745436daee342e1a747d1",
+      "question": "Welches Ballett von Tschaikowsky spielt am Heiligabend?",
+      "answers": [
+        "der nussknacker",
+        "nussknacker"
+      ],
+      "wrong_answers": [
+        "schwanensee",
+        "dornröschen",
+        "giselle"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "40253867210f03bb546f0bd4f9daf59b",
+      "question": "Wie heißt der fröhliche Schneemann in Disneys \"Die Eiskönigin\"?",
+      "answers": [
+        "olaf"
+      ],
+      "wrong_answers": [
+        "sven",
+        "kristoff",
+        "hans"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "8d174261b8a165c4e7e67de8408c1106",
+      "question": "In welchem dieser Länder fällt Weihnachten in den Sommer?",
+      "answers": [
+        "australien"
+      ],
+      "wrong_answers": [
+        "kanada",
+        "japan",
+        "schweden"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "c6e19018155202a036882639bb675457",
+      "question": "In welchem Monat ist auf der Nordhalbkugel der kürzeste Tag des Jahres?",
+      "answers": [
+        "dezember"
+      ],
+      "wrong_answers": [
+        "november",
+        "januar",
+        "februar"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "677314f963be4e23b7fd0ef24fd6e623",
+      "question": "In welcher Stadt senkt sich an Silvester die berühmte Kugel am Times Square?",
+      "answers": [
+        "new york",
+        "new york city"
+      ],
+      "wrong_answers": [
+        "las vegas",
+        "chicago",
+        "boston"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "9934d82ff6a7bcf1a41be92faf11608e",
+      "question": "Welches schottische Lied wird oft an Silvester um Mitternacht gesungen?",
+      "answers": [
+        "auld lang syne"
+      ],
+      "wrong_answers": [
+        "scotland the brave",
+        "danny boy",
+        "greensleeves"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "069f3009ed4e9577ba2e751895e4ce9c",
+      "question": "Wie viele Gerichte werden traditionell beim litauischen Heiligabendessen Kūčios serviert?",
+      "answers": [
+        "12"
+      ],
+      "wrong_answers": [
+        "7",
+        "9",
+        "15"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "94c5aca4622ebac57273385e37593a93",
+      "question": "Bei welcher Wintersportart wird das Eis mit Besen gewischt?",
+      "answers": [
+        "curling"
+      ],
+      "wrong_answers": [
+        "biathlon",
+        "rennrodeln",
+        "skeleton"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "d80f5b0e7a218748820ee2ee13baaf05",
+      "question": "Welches dieser Tiere bekommt im Winter ein weißes Fell?",
+      "answers": [
+        "polarfuchs",
+        "der polarfuchs",
+        "eisfuchs"
+      ],
+      "wrong_answers": [
+        "eichhörnchen",
+        "dachs",
+        "braunbär"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "de"
+    },
+    {
+      "id": "9d0aa48e0e43db74f23af33469fac8dc",
+      "question": "Wie viele Weihnachtsgesellen besuchen nach isländischem Brauch die Kinder?",
+      "answers": [
+        "13"
+      ],
+      "wrong_answers": [
+        "3",
+        "7",
+        "24"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "de"
+    },
+    {
+      "id": "2720631eb3c690d9a8417f29ac46875d",
+      "question": "Wer bringt in Italien in der Nacht vor dem Dreikönigstag auf einem Besen Geschenke?",
+      "answers": [
+        "la befana",
+        "befana"
+      ],
+      "wrong_answers": [
+        "strega nona",
+        "baba jaga",
+        "perchta"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "de"
+    },
+    {
+      "id": "c398b0dc2bb1b1fc0d9d6689a623a52e",
+      "question": "Welche gehörnte Gestalt des Alpenraums erschreckt der Sage nach unartige Kinder?",
+      "answers": [
+        "krampus"
+      ],
+      "wrong_answers": [
+        "yeti",
+        "troll",
+        "minotaurus"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "de"
+    },
+    {
+      "id": "834db6d58a7116aa63dc25f639816418",
+      "question": "Wer schrieb das Lied \"Jingle Bells\"?",
+      "answers": [
+        "james lord pierpont",
+        "james pierpont",
+        "pierpont"
+      ],
+      "wrong_answers": [
+        "stephen foster",
+        "john philip sousa",
+        "scott joplin"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "de"
+    },
+    {
+      "id": "ced6427d9d3354edb8a8efc819f860c9",
+      "question": "Wer schrieb das Lied \"White Christmas\"?",
+      "answers": [
+        "irving berlin",
+        "berlin"
+      ],
+      "wrong_answers": [
+        "cole porter",
+        "george gershwin",
+        "bing crosby"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "de"
+    },
+    {
+      "id": "97a98910fc3678902f64452618277577",
+      "question": "Welche schwedische Stadt ist für ihren riesigen Weihnachtsbock aus Stroh bekannt?",
+      "answers": [
+        "gävle",
+        "gaevle",
+        "gavle"
+      ],
+      "wrong_answers": [
+        "uppsala",
+        "malmö",
+        "kiruna"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "de"
+    },
+    {
+      "id": "5acab2c4ac47eaa1efa608c2fe784428",
+      "question": "Welcher Farmer aus Vermont wurde durch Fotos einzelner Schneeflocken berühmt?",
+      "answers": [
+        "wilson bentley",
+        "bentley"
+      ],
+      "wrong_answers": [
+        "ansel adams",
+        "george eastman",
+        "louis agassiz"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "de"
+    },
+    {
+      "id": "373774fae3307e48e07b1ae3ee99df69",
+      "question": "Welches dieser Länder begrüßt das neue Jahr zuerst?",
+      "answers": [
+        "kiribati"
+      ],
+      "wrong_answers": [
+        "japan",
+        "portugal",
+        "brasilien"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "de"
+    },
+    {
+      "id": "7abff9b6265f746180884f95b51e6432",
+      "question": "Aus welchem Land stammt ursprünglich der Weihnachtsstern, die beliebte Zimmerpflanze?",
+      "answers": [
+        "mexiko"
+      ],
+      "wrong_answers": [
+        "brasilien",
+        "indien",
+        "spanien"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "de"
+    },
+    {
+      "id": "66c2dcb7e6ea4da63cde39aaee887866",
+      "question": "Was bedeutet das hebräische Wort \"Chanukka\"?",
+      "answers": [
+        "einweihung",
+        "weihe",
+        "wiedereinweihung"
+      ],
+      "wrong_answers": [
+        "licht",
+        "wunder",
+        "freiheit"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "de"
+    },
+    {
+      "id": "270c1ad75c5dc87d67b5a4c191d39a17",
+      "question": "In welchem Land heißt Silvester \"Hogmanay\"?",
+      "answers": [
+        "schottland"
+      ],
+      "wrong_answers": [
+        "irland",
+        "wales",
+        "island"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "de"
+    },
+    {
+      "id": "061856d920503c3eae54070cb1ac3c28",
+      "question": "Welche Nudeln isst man in Japan traditionell an Silvester?",
+      "answers": [
+        "soba",
+        "soba-nudeln",
+        "toshikoshi soba"
+      ],
+      "wrong_answers": [
+        "udon",
+        "ramen",
+        "somen"
+      ],
+      "category": "winter_holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "de"
     }
   ]
 }

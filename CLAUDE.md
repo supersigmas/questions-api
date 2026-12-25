@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 **Local (dev):**
 ```bash
 pip install -r requirements.txt
-python app.py          # runs on http://0.0.0.0:5000 with debug=True
+python app.py          # runs on http://0.0.0.0:5000
 ```
 
 **Docker:**
