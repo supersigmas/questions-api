@@ -5,7 +5,7 @@ Batch add: Winter Holidays questions across the 6 active languages
 
   - id = md5(english question text)  (join key across all languages)
   - answers and wrong_answers lowercase, each < 30 characters
-  - category = "Winter Holidays"; easy (600) / normal (700 medium, 800 hard)
+  - category = "winter_holidays"; easy (600) / normal (700 medium, 800 hard)
   - semantic dedup vs the English corpus (and embeddings.json if present) at
     DEDUP_THRESHOLD (default 0.92), including within this batch
   - idempotent: ids already present are skipped
@@ -26,7 +26,7 @@ from enrichment import (
 )
 
 LANGS = ["en", "de", "es", "fr", "lt", "ru"]
-CATEGORY = "Winter Holidays"
+CATEGORY = "winter_holidays"
 QFILE = "translations/questions_{}.json"
 THRESHOLD = float(os.environ.get("DEDUP_THRESHOLD", "0.92"))
 

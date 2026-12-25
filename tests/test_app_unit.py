@@ -165,14 +165,14 @@ def test_is_winter_season_bounds(client, month, day, expected):
 
 def test_categories_always_include_winter_holidays_in_season(client):
     test_client, app_module = client
-    fixture = CATEGORY_FIXTURE + [dict(CATEGORY_FIXTURE[0], category="Winter Holidays")]
+    fixture = CATEGORY_FIXTURE + [dict(CATEGORY_FIXTURE[0], category="winter_holidays")]
     with patch.object(app_module, "_load_questions", return_value=fixture), \
          patch.object(app_module, "_is_halloween_season", return_value=False), \
          patch.object(app_module, "_is_winter_season", return_value=True):
         for _ in range(8):  # stay under the 10/min rate limit
             cats = test_client.get("/categories", headers=AUTH).get_json()["categories"]
             assert len(cats) == 4 and len(set(cats)) == 4
-            assert cats.count("Winter Holidays") == 1
+            assert cats.count("winter_holidays") == 1
 
 
 def test_categories_not_forced_out_of_season(client):

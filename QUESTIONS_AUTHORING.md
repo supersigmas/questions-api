@@ -114,10 +114,10 @@ Run `python verify_parity.py` after a batch to confirm the 6 active files agree.
 ```
 art, asia, entertainment, food, gaming, general, geography, halloween, history,
 literature, lithuania, math, movies, nature, science, sports, technology,
-Winter Holidays
+winter_holidays
 ```
 
-`Winter Holidays` uses its own points scale: 600 (`easy`), 700 and 800 (`normal`).
+`winter_holidays` uses its own points scale: 600 (`easy`), 700 and 800 (`normal`).
 
 **Allowed `difficulty`** and the matching `points`:
 

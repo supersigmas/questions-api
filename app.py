@@ -83,7 +83,7 @@ def _is_halloween_season(today: date = None) -> bool:
     return start <= (today.month, today.day) <= end
 
 
-WINTER_CATEGORY = "Winter Holidays"
+WINTER_CATEGORY = "winter_holidays"
 WINTER_SEASON = ((12, 1), (1, 7))  # (month, day) start/end, inclusive
 
 
