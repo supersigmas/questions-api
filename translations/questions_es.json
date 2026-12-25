@@ -73730,6 +73730,1029 @@
       "difficulty": "normal",
       "points": 800,
       "language": "es"
+    },
+    {
+      "id": "4942180ccf074f541498451c5050a36a",
+      "question": "¿De qué color se suele representar hoy el traje de Papá Noel?",
+      "answers": [
+        "rojo"
+      ],
+      "wrong_answers": [
+        "verde",
+        "azul",
+        "amarillo"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "7c31a109ab6e1df03ee3af11d2f438d0",
+      "question": "¿Qué verdura se usa tradicionalmente como nariz de un muñeco de nieve?",
+      "answers": [
+        "zanahoria",
+        "una zanahoria"
+      ],
+      "wrong_answers": [
+        "pepino",
+        "patata",
+        "cebolla"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "a3345278977b9c4b7f4b42343a94dec9",
+      "question": "¿Qué animales tiran del trineo de Papá Noel?",
+      "answers": [
+        "renos",
+        "reno"
+      ],
+      "wrong_answers": [
+        "caballos",
+        "perros husky",
+        "camellos"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "79bb886bc0635dd0e1057f14c2621eb5",
+      "question": "¿Qué día de diciembre se celebra la Navidad?",
+      "answers": [
+        "25 de diciembre",
+        "el 25 de diciembre",
+        "25"
+      ],
+      "wrong_answers": [
+        "6 de diciembre",
+        "13 de diciembre",
+        "31 de diciembre"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "878635bfe8ccf533f6e19b5f9fe32cb4",
+      "question": "¿Cómo se llama la última noche del año?",
+      "answers": [
+        "nochevieja",
+        "fin de año",
+        "fin de ano"
+      ],
+      "wrong_answers": [
+        "nochebuena",
+        "noche de reyes",
+        "halloween"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "9f61b73fb1d8ab65d6622eaa7c6fba3e",
+      "question": "¿Cuántas noches dura la fiesta de Janucá?",
+      "answers": [
+        "8"
+      ],
+      "wrong_answers": [
+        "7",
+        "10",
+        "12"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "f3558417c8866490bea1b3a2395aedf5",
+      "question": "¿Qué cae de las nubes en invierno en forma de suaves copos blancos?",
+      "answers": [
+        "nieve",
+        "la nieve"
+      ],
+      "wrong_answers": [
+        "granizo",
+        "rocío",
+        "niebla"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "551171faa7493dc81d82098d781d328a",
+      "question": "¿Cuántas puntas tiene un copo de nieve típico?",
+      "answers": [
+        "6"
+      ],
+      "wrong_answers": [
+        "4",
+        "5",
+        "8"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "dd999dd63cf06ecfd86df86f2ab4feaf",
+      "question": "¿Bajo qué planta es tradición besarse en Navidad?",
+      "answers": [
+        "muérdago",
+        "muerdago",
+        "el muérdago",
+        "el muerdago"
+      ],
+      "wrong_answers": [
+        "acebo",
+        "hiedra",
+        "helecho"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "c43a293e103821b6313792f2649f7ee3",
+      "question": "¿Qué adorno suele colocarse en lo más alto del árbol de Navidad?",
+      "answers": [
+        "estrella",
+        "una estrella"
+      ],
+      "wrong_answers": [
+        "herradura",
+        "calabaza",
+        "reloj"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "eabd9c6d31cd1a8f702c901684e25137",
+      "question": "¿De qué color es la nariz luminosa del reno Rodolfo?",
+      "answers": [
+        "rojo",
+        "roja"
+      ],
+      "wrong_answers": [
+        "azul",
+        "verde",
+        "morado"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "39e1dedcd7e23f88a6c10496e6afbe3e",
+      "question": "¿En qué película el pequeño Kevin defiende su casa de dos ladrones en Navidad?",
+      "answers": [
+        "solo en casa",
+        "mi pobre angelito"
+      ],
+      "wrong_answers": [
+        "elf",
+        "polar express",
+        "un padre en apuros"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "ecca992bed813724c728418e451173a6",
+      "question": "¿Qué gruñón personaje verde intenta robar la Navidad?",
+      "answers": [
+        "el grinch",
+        "grinch"
+      ],
+      "wrong_answers": [
+        "shrek",
+        "yoda",
+        "hulk"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "c3fc78c7a1c58b56eea661997878b02b",
+      "question": "¿A cuántos grados Celsius se congela normalmente el agua pura?",
+      "answers": [
+        "0"
+      ],
+      "wrong_answers": [
+        "-10",
+        "10",
+        "32"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "ae5eb2994275b7cd651d403a2a5f2c51",
+      "question": "¿Cuál de estos animales hiberna durante el invierno?",
+      "answers": [
+        "erizo",
+        "el erizo"
+      ],
+      "wrong_answers": [
+        "reno",
+        "pingüino",
+        "lobo"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "c4f7c8078b6450aef4a3b1b83bcb4898",
+      "question": "¿Qué dejan los niños en España la noche de Reyes para que les pongan regalos al lado?",
+      "answers": [
+        "zapatos",
+        "los zapatos",
+        "zapato"
+      ],
+      "wrong_answers": [
+        "sombreros",
+        "bufandas",
+        "guantes"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "50a42363df56337ce095c0ec4e0e6c62",
+      "question": "¿Qué te pones en los pies para deslizarte por un estanque helado?",
+      "answers": [
+        "patines de hielo",
+        "patines"
+      ],
+      "wrong_answers": [
+        "esquís",
+        "raquetas de nieve",
+        "sandalias"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "7c2397e95385d7c948213925301fe90a",
+      "question": "¿Qué ilumina el cielo a medianoche en muchas celebraciones de Año Nuevo?",
+      "answers": [
+        "fuegos artificiales",
+        "cohetes"
+      ],
+      "wrong_answers": [
+        "arcoíris",
+        "cometas",
+        "globos meteorológicos"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "b88139aba5c0e4bab615b849560ea90b",
+      "question": "¿Qué estación comienza en diciembre en el hemisferio norte?",
+      "answers": [
+        "invierno",
+        "el invierno"
+      ],
+      "wrong_answers": [
+        "primavera",
+        "verano",
+        "otoño"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "d567fbaaf69f9d589ae8ed1fc3066ce8",
+      "question": "¿A qué letra del alfabeto se parece un bastón de caramelo?",
+      "answers": [
+        "j",
+        "jota"
+      ],
+      "wrong_answers": [
+        "o",
+        "x",
+        "t"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "ffeeb70906fd70a5e989a6530dac4b21",
+      "question": "¿Cómo se llama una casa en forma de cúpula hecha con bloques de nieve?",
+      "answers": [
+        "iglú",
+        "iglu",
+        "un iglú",
+        "un iglu"
+      ],
+      "wrong_answers": [
+        "tipi",
+        "yurta",
+        "cabaña de troncos"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "660c1f92d7675409c0e091e3faf55db3",
+      "question": "¿En qué mes cae el día de Año Nuevo en el calendario gregoriano?",
+      "answers": [
+        "enero"
+      ],
+      "wrong_answers": [
+        "diciembre",
+        "febrero",
+        "marzo"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "aa293ba17cba47e56a74a0b66251eade",
+      "question": "¿Qué especia se vende en ramas de corteza enrollada y aromatiza muchas bebidas de invierno?",
+      "answers": [
+        "canela",
+        "la canela"
+      ],
+      "wrong_answers": [
+        "nuez moscada",
+        "azafrán",
+        "pimienta negra"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "f8d21d763d9f05a2f6b78eda422d9fe1",
+      "question": "¿Sobre qué te sientas normalmente para deslizarte por una colina nevada?",
+      "answers": [
+        "trineo",
+        "un trineo"
+      ],
+      "wrong_answers": [
+        "monopatín",
+        "tabla de surf",
+        "canoa"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "es"
+    },
+    {
+      "id": "19b6922f82f719b210cd1a8f4581639d",
+      "question": "¿A qué país se atribuye normalmente el origen del árbol de Navidad?",
+      "answers": [
+        "alemania"
+      ],
+      "wrong_answers": [
+        "francia",
+        "noruega",
+        "italia"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "274c4e0c4d20c7bc510051458df54b2c",
+      "question": "¿En qué ciudad finlandesa se puede visitar la famosa Aldea de Papá Noel?",
+      "answers": [
+        "rovaniemi"
+      ],
+      "wrong_answers": [
+        "helsinki",
+        "tampere",
+        "turku"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "78bab5893dc5cc122235a324081a48b5",
+      "question": "¿Qué país regala cada año a Londres el árbol de Navidad de Trafalgar Square?",
+      "answers": [
+        "noruega"
+      ],
+      "wrong_answers": [
+        "suecia",
+        "finlandia",
+        "canadá"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "6a49ec9e78b860935f0000fc26c868dc",
+      "question": "¿En qué país se interpretó por primera vez el villancico \"Noche de paz\"?",
+      "answers": [
+        "austria"
+      ],
+      "wrong_answers": [
+        "españa",
+        "francia",
+        "italia"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "6a5ad5b499358d1322b9e79ae506d701",
+      "question": "¿Cuántos brazos para velas tiene la januquiá, el candelabro de Janucá?",
+      "answers": [
+        "9"
+      ],
+      "wrong_answers": [
+        "6",
+        "7",
+        "12"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "4080c6af82172126ff2e0d052cbbcffd",
+      "question": "¿Cómo se llama la peonza con la que se juega en Janucá?",
+      "answers": [
+        "dreidel",
+        "sevivón",
+        "sevivon",
+        "perinola"
+      ],
+      "wrong_answers": [
+        "yoyó",
+        "diábolo",
+        "kendama"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "cbafeeed98337b9de42b0528e4871cc4",
+      "question": "¿Qué tortitas fritas de patata son típicas de Janucá?",
+      "answers": [
+        "latkes",
+        "latke"
+      ],
+      "wrong_answers": [
+        "pierogi",
+        "churros",
+        "faláfel"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "b2fcd534ee7b5ab0aa5ca815a9d5218a",
+      "question": "¿De qué fruta se comen doce unidades en España con las campanadas de Nochevieja?",
+      "answers": [
+        "uvas",
+        "las uvas",
+        "uva"
+      ],
+      "wrong_answers": [
+        "cerezas",
+        "fresas",
+        "higos"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "0b5f50df2f7c1594cef96965d7b59f49",
+      "question": "¿Qué comida rápida se ha convertido en un popular menú navideño en Japón?",
+      "answers": [
+        "pollo frito",
+        "kfc"
+      ],
+      "wrong_answers": [
+        "hamburguesas",
+        "pizza",
+        "perritos calientes"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "d4212d9234550fbcbe02f2f3ff0bd1e5",
+      "question": "¿Qué pan dulce navideño, alto y con forma de cúpula, procede de Milán?",
+      "answers": [
+        "panettone",
+        "panetone",
+        "panetón",
+        "paneton"
+      ],
+      "wrong_answers": [
+        "focaccia",
+        "chapata",
+        "tiramisú"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "32467a1f98609f136b9f94f06a1bd845",
+      "question": "¿Cómo se llama el pan de frutas navideño tradicional de Alemania?",
+      "answers": [
+        "stollen",
+        "christstollen"
+      ],
+      "wrong_answers": [
+        "pretzel",
+        "strudel",
+        "pumpernickel"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "1d379f27433124035226d287a584c3ec",
+      "question": "¿Quién escribió \"Cuento de Navidad\"?",
+      "answers": [
+        "charles dickens",
+        "dickens"
+      ],
+      "wrong_answers": [
+        "mark twain",
+        "jane austen",
+        "oscar wilde"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "c6c5ad69da67b00f6955558d793aeab4",
+      "question": "¿Cómo se llama el avaro protagonista de \"Cuento de Navidad\"?",
+      "answers": [
+        "ebenezer scrooge",
+        "scrooge"
+      ],
+      "wrong_answers": [
+        "oliver twist",
+        "bob cratchit",
+        "david copperfield"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "89bb7f663bc4911c61546f6938cb44b6",
+      "question": "¿Qué dúo lanzó el éxito \"Last Christmas\"?",
+      "answers": [
+        "wham!",
+        "wham"
+      ],
+      "wrong_answers": [
+        "pet shop boys",
+        "eurythmics",
+        "roxette"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "aba228a0e153f87263beaf77f85bdf11",
+      "question": "¿Quién canta el éxito \"All I Want for Christmas Is You\"?",
+      "answers": [
+        "mariah carey",
+        "carey"
+      ],
+      "wrong_answers": [
+        "whitney houston",
+        "celine dion",
+        "madonna"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "887307517ca745436daee342e1a747d1",
+      "question": "¿Qué ballet de Chaikovski transcurre en Nochebuena?",
+      "answers": [
+        "el cascanueces",
+        "cascanueces"
+      ],
+      "wrong_answers": [
+        "el lago de los cisnes",
+        "la bella durmiente",
+        "giselle"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "40253867210f03bb546f0bd4f9daf59b",
+      "question": "¿Cómo se llama el alegre muñeco de nieve de \"Frozen\" de Disney?",
+      "answers": [
+        "olaf"
+      ],
+      "wrong_answers": [
+        "sven",
+        "kristoff",
+        "hans"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "8d174261b8a165c4e7e67de8408c1106",
+      "question": "¿En cuál de estos países la Navidad cae en verano?",
+      "answers": [
+        "australia"
+      ],
+      "wrong_answers": [
+        "canadá",
+        "japón",
+        "suecia"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "c6e19018155202a036882639bb675457",
+      "question": "¿En qué mes es el día más corto del año en el hemisferio norte?",
+      "answers": [
+        "diciembre"
+      ],
+      "wrong_answers": [
+        "noviembre",
+        "enero",
+        "febrero"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "677314f963be4e23b7fd0ef24fd6e623",
+      "question": "¿En qué ciudad baja la famosa bola de Times Square en Nochevieja?",
+      "answers": [
+        "nueva york",
+        "new york"
+      ],
+      "wrong_answers": [
+        "las vegas",
+        "chicago",
+        "boston"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "9934d82ff6a7bcf1a41be92faf11608e",
+      "question": "¿Qué canción escocesa se suele cantar a medianoche en Nochevieja?",
+      "answers": [
+        "auld lang syne"
+      ],
+      "wrong_answers": [
+        "scotland the brave",
+        "danny boy",
+        "greensleeves"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "069f3009ed4e9577ba2e751895e4ce9c",
+      "question": "¿Cuántos platos se sirven tradicionalmente en la cena lituana de Nochebuena, llamada Kūčios?",
+      "answers": [
+        "12"
+      ],
+      "wrong_answers": [
+        "7",
+        "9",
+        "15"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "94c5aca4622ebac57273385e37593a93",
+      "question": "¿En qué deporte de invierno se barre el hielo con cepillos?",
+      "answers": [
+        "curling"
+      ],
+      "wrong_answers": [
+        "biatlón",
+        "luge",
+        "skeleton"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "d80f5b0e7a218748820ee2ee13baaf05",
+      "question": "¿A cuál de estos animales le crece un pelaje blanco en invierno?",
+      "answers": [
+        "zorro ártico",
+        "zorro artico",
+        "el zorro ártico",
+        "el zorro artico",
+        "zorro polar"
+      ],
+      "wrong_answers": [
+        "ardilla roja",
+        "tejón",
+        "oso pardo"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "es"
+    },
+    {
+      "id": "9d0aa48e0e43db74f23af33469fac8dc",
+      "question": "¿Cuántos \"muchachos de Yule\" visitan a los niños según la tradición islandesa?",
+      "answers": [
+        "13"
+      ],
+      "wrong_answers": [
+        "3",
+        "7",
+        "24"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "es"
+    },
+    {
+      "id": "2720631eb3c690d9a8417f29ac46875d",
+      "question": "En el folclore italiano, ¿quién vuela en escoba repartiendo regalos la víspera de Reyes?",
+      "answers": [
+        "la befana",
+        "befana"
+      ],
+      "wrong_answers": [
+        "strega nona",
+        "baba yaga",
+        "perchta"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "es"
+    },
+    {
+      "id": "c398b0dc2bb1b1fc0d9d6689a623a52e",
+      "question": "¿Qué criatura con cuernos del folclore alpino asusta a los niños traviesos?",
+      "answers": [
+        "krampus"
+      ],
+      "wrong_answers": [
+        "yeti",
+        "trol",
+        "minotauro"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "es"
+    },
+    {
+      "id": "834db6d58a7116aa63dc25f639816418",
+      "question": "¿Quién compuso la canción \"Jingle Bells\"?",
+      "answers": [
+        "james lord pierpont",
+        "james pierpont",
+        "pierpont"
+      ],
+      "wrong_answers": [
+        "stephen foster",
+        "john philip sousa",
+        "scott joplin"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "es"
+    },
+    {
+      "id": "ced6427d9d3354edb8a8efc819f860c9",
+      "question": "¿Quién compuso la canción \"White Christmas\"?",
+      "answers": [
+        "irving berlin",
+        "berlin"
+      ],
+      "wrong_answers": [
+        "cole porter",
+        "george gershwin",
+        "bing crosby"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "es"
+    },
+    {
+      "id": "97a98910fc3678902f64452618277577",
+      "question": "¿Qué ciudad sueca es famosa por levantar cada Navidad una cabra gigante de paja?",
+      "answers": [
+        "gävle",
+        "gavle"
+      ],
+      "wrong_answers": [
+        "uppsala",
+        "malmö",
+        "kiruna"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "es"
+    },
+    {
+      "id": "5acab2c4ac47eaa1efa608c2fe784428",
+      "question": "¿Qué granjero de Vermont se hizo famoso por fotografiar copos de nieve uno a uno?",
+      "answers": [
+        "wilson bentley",
+        "bentley"
+      ],
+      "wrong_answers": [
+        "ansel adams",
+        "george eastman",
+        "louis agassiz"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "es"
+    },
+    {
+      "id": "373774fae3307e48e07b1ae3ee99df69",
+      "question": "¿Cuál de estos países recibe antes el Año Nuevo?",
+      "answers": [
+        "kiribati"
+      ],
+      "wrong_answers": [
+        "japón",
+        "portugal",
+        "brasil"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "es"
+    },
+    {
+      "id": "7abff9b6265f746180884f95b51e6432",
+      "question": "¿De qué país es originaria la flor de Pascua o poinsetia?",
+      "answers": [
+        "méxico",
+        "mexico",
+        "méjico",
+        "mejico"
+      ],
+      "wrong_answers": [
+        "brasil",
+        "india",
+        "españa"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "es"
+    },
+    {
+      "id": "66c2dcb7e6ea4da63cde39aaee887866",
+      "question": "¿Qué significa la palabra hebrea \"Janucá\"?",
+      "answers": [
+        "dedicación",
+        "dedicacion",
+        "inauguración",
+        "inauguracion",
+        "consagración",
+        "consagracion"
+      ],
+      "wrong_answers": [
+        "luz",
+        "milagro",
+        "libertad"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "es"
+    },
+    {
+      "id": "270c1ad75c5dc87d67b5a4c191d39a17",
+      "question": "¿En qué país se llama \"Hogmanay\" a la celebración de Nochevieja?",
+      "answers": [
+        "escocia"
+      ],
+      "wrong_answers": [
+        "irlanda",
+        "gales",
+        "islandia"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "es"
+    },
+    {
+      "id": "061856d920503c3eae54070cb1ac3c28",
+      "question": "¿Qué fideos se comen tradicionalmente en Japón en Nochevieja?",
+      "answers": [
+        "soba",
+        "fideos soba",
+        "toshikoshi soba"
+      ],
+      "wrong_answers": [
+        "udon",
+        "ramen",
+        "somen"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "es"
     }
   ]
 }

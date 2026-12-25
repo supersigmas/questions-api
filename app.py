@@ -83,6 +83,18 @@ def _is_halloween_season(today: date = None) -> bool:
     return start <= (today.month, today.day) <= end
 
 
+WINTER_CATEGORY = "Winter Holidays"
+WINTER_SEASON = ((12, 1), (1, 7))  # (month, day) start/end, inclusive
+
+
+def _is_winter_season(today: date = None) -> bool:
+    """True from Dec 1 through Jan 7, spanning the new year."""
+    today = today or date.today()
+    start, end = WINTER_SEASON
+    day = (today.month, today.day)
+    return day >= start or day <= end
+
+
 def collect_categories(data) -> list:
     """
     Collect all categories from the data
@@ -184,11 +196,16 @@ def get_category():
     data = _load_questions()
     categories = collect_categories(data)
     random.shuffle(categories)
-    if _is_halloween_season() and HALLOWEEN_CATEGORY in categories:
-        # During Halloween season, always include halloween as one of the 4.
-        categories.remove(HALLOWEEN_CATEGORY)
+    featured = None
+    if _is_halloween_season():
+        featured = HALLOWEEN_CATEGORY
+    elif _is_winter_season():
+        featured = WINTER_CATEGORY
+    if featured in categories:
+        # In season, always include the seasonal category as one of the 4.
+        categories.remove(featured)
         categories = categories[:3]
-        categories.insert(random.randint(0, len(categories)), HALLOWEEN_CATEGORY)
+        categories.insert(random.randint(0, len(categories)), featured)
     else:
         categories = categories[:4]
 
@@ -237,4 +254,4 @@ if __name__ == "__main__":
     """
 
     # app.run()
-    app.run(host="0.0.0.0", port=5000, debug=True)
+    app.run(host="0.0.0.0", port=5000)

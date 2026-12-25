@@ -73596,6 +73596,1023 @@
       "difficulty": "normal",
       "points": 800,
       "language": "ru"
+    },
+    {
+      "id": "4942180ccf074f541498451c5050a36a",
+      "question": "В костюме какого цвета сегодня обычно изображают Санта-Клауса?",
+      "answers": [
+        "красный",
+        "красного"
+      ],
+      "wrong_answers": [
+        "зелёный",
+        "синий",
+        "жёлтый"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "7c31a109ab6e1df03ee3af11d2f438d0",
+      "question": "Какой овощ традиционно служит носом снеговика?",
+      "answers": [
+        "морковь",
+        "морковка"
+      ],
+      "wrong_answers": [
+        "огурец",
+        "картофель",
+        "лук"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "a3345278977b9c4b7f4b42343a94dec9",
+      "question": "Какие животные везут сани Санта-Клауса?",
+      "answers": [
+        "северные олени",
+        "олени"
+      ],
+      "wrong_answers": [
+        "лошади",
+        "хаски",
+        "верблюды"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "79bb886bc0635dd0e1057f14c2621eb5",
+      "question": "Какого числа декабря отмечают католическое Рождество?",
+      "answers": [
+        "25 декабря",
+        "25",
+        "25-го декабря"
+      ],
+      "wrong_answers": [
+        "6 декабря",
+        "13 декабря",
+        "31 декабря"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "878635bfe8ccf533f6e19b5f9fe32cb4",
+      "question": "Как называют праздничный вечер 31 декабря?",
+      "answers": [
+        "канун нового года",
+        "новогодняя ночь"
+      ],
+      "wrong_answers": [
+        "сочельник",
+        "масленица",
+        "хэллоуин"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "9f61b73fb1d8ab65d6622eaa7c6fba3e",
+      "question": "Сколько ночей длится праздник Ханука?",
+      "answers": [
+        "8"
+      ],
+      "wrong_answers": [
+        "7",
+        "10",
+        "12"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "f3558417c8866490bea1b3a2395aedf5",
+      "question": "Что падает зимой из облаков мягкими белыми хлопьями?",
+      "answers": [
+        "снег"
+      ],
+      "wrong_answers": [
+        "град",
+        "роса",
+        "туман"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "551171faa7493dc81d82098d781d328a",
+      "question": "Сколько лучей у типичной снежинки?",
+      "answers": [
+        "6"
+      ],
+      "wrong_answers": [
+        "4",
+        "5",
+        "8"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "dd999dd63cf06ecfd86df86f2ab4feaf",
+      "question": "Под каким растением по традиции целуются на Рождество?",
+      "answers": [
+        "омела",
+        "омелой"
+      ],
+      "wrong_answers": [
+        "остролист",
+        "плющ",
+        "папоротник"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "c43a293e103821b6313792f2649f7ee3",
+      "question": "Какое украшение часто венчает верхушку новогодней ёлки?",
+      "answers": [
+        "звезда",
+        "звёздочка",
+        "звездочка"
+      ],
+      "wrong_answers": [
+        "подкова",
+        "тыква",
+        "часы"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "eabd9c6d31cd1a8f702c901684e25137",
+      "question": "Какого цвета светящийся нос у оленя Рудольфа?",
+      "answers": [
+        "красный",
+        "красного"
+      ],
+      "wrong_answers": [
+        "синий",
+        "зелёный",
+        "фиолетовый"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "39e1dedcd7e23f88a6c10496e6afbe3e",
+      "question": "В каком фильме маленький Кевин на Рождество защищает свой дом от двух грабителей?",
+      "answers": [
+        "один дома"
+      ],
+      "wrong_answers": [
+        "эльф",
+        "полярный экспресс",
+        "подарок на рождество"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "ecca992bed813724c728418e451173a6",
+      "question": "Какой ворчливый зелёный персонаж пытается украсть Рождество?",
+      "answers": [
+        "гринч"
+      ],
+      "wrong_answers": [
+        "шрек",
+        "йода",
+        "халк"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "c3fc78c7a1c58b56eea661997878b02b",
+      "question": "При какой температуре по Цельсию обычно замерзает чистая вода?",
+      "answers": [
+        "0"
+      ],
+      "wrong_answers": [
+        "-10",
+        "10",
+        "32"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "ae5eb2994275b7cd651d403a2a5f2c51",
+      "question": "Какое из этих животных впадает зимой в спячку?",
+      "answers": [
+        "ёж",
+        "еж",
+        "ёжик",
+        "ежик"
+      ],
+      "wrong_answers": [
+        "северный олень",
+        "пингвин",
+        "волк"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "c4f7c8078b6450aef4a3b1b83bcb4898",
+      "question": "Кто приносит подарки на Новый год вместе со Снегурочкой?",
+      "answers": [
+        "дед мороз",
+        "дедушка мороз"
+      ],
+      "wrong_answers": [
+        "кощей бессмертный",
+        "домовой",
+        "водяной"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "50a42363df56337ce095c0ec4e0e6c62",
+      "question": "Что надевают на ноги, чтобы скользить по замёрзшему пруду?",
+      "answers": [
+        "коньки"
+      ],
+      "wrong_answers": [
+        "лыжи",
+        "снегоступы",
+        "сандалии"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "7c2397e95385d7c948213925301fe90a",
+      "question": "Что во многих странах освещает небо в новогоднюю полночь?",
+      "answers": [
+        "фейерверк",
+        "фейерверки",
+        "салют"
+      ],
+      "wrong_answers": [
+        "радуга",
+        "воздушные змеи",
+        "метеозонды"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "b88139aba5c0e4bab615b849560ea90b",
+      "question": "Какое время года начинается в декабре в Северном полушарии?",
+      "answers": [
+        "зима"
+      ],
+      "wrong_answers": [
+        "весна",
+        "лето",
+        "осень"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "d567fbaaf69f9d589ae8ed1fc3066ce8",
+      "question": "На какую букву латинского алфавита похожа рождественская карамельная трость?",
+      "answers": [
+        "j",
+        "джей"
+      ],
+      "wrong_answers": [
+        "o",
+        "x",
+        "t"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "ffeeb70906fd70a5e989a6530dac4b21",
+      "question": "Как называется куполообразный дом из снежных блоков?",
+      "answers": [
+        "иглу"
+      ],
+      "wrong_answers": [
+        "вигвам",
+        "юрта",
+        "изба"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "660c1f92d7675409c0e091e3faf55db3",
+      "question": "В каком месяце наступает Новый год по григорианскому календарю?",
+      "answers": [
+        "январь",
+        "в январе"
+      ],
+      "wrong_answers": [
+        "декабрь",
+        "февраль",
+        "март"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "aa293ba17cba47e56a74a0b66251eade",
+      "question": "Какую пряность продают в виде свёрнутых палочек коры и часто добавляют в горячие зимние напитки?",
+      "answers": [
+        "корица",
+        "корицу"
+      ],
+      "wrong_answers": [
+        "мускатный орех",
+        "шафран",
+        "чёрный перец"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "f8d21d763d9f05a2f6b78eda422d9fe1",
+      "question": "На чём обычно катаются сидя с заснеженной горки?",
+      "answers": [
+        "санки",
+        "сани",
+        "санках",
+        "на санках"
+      ],
+      "wrong_answers": [
+        "скейтборд",
+        "доска для сёрфинга",
+        "каноэ"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "easy",
+      "points": 600,
+      "language": "ru"
+    },
+    {
+      "id": "19b6922f82f719b210cd1a8f4581639d",
+      "question": "Какую страну принято считать родиной традиции рождественской ёлки?",
+      "answers": [
+        "германия"
+      ],
+      "wrong_answers": [
+        "франция",
+        "норвегия",
+        "италия"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "274c4e0c4d20c7bc510051458df54b2c",
+      "question": "В каком финском городе находится знаменитая деревня Санта-Клауса?",
+      "answers": [
+        "рованиеми"
+      ],
+      "wrong_answers": [
+        "хельсинки",
+        "тампере",
+        "турку"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "78bab5893dc5cc122235a324081a48b5",
+      "question": "Какая страна ежегодно дарит Лондону ёлку для Трафальгарской площади?",
+      "answers": [
+        "норвегия"
+      ],
+      "wrong_answers": [
+        "швеция",
+        "финляндия",
+        "канада"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "6a49ec9e78b860935f0000fc26c868dc",
+      "question": "В какой стране впервые исполнили рождественскую песню «Тихая ночь»?",
+      "answers": [
+        "австрия",
+        "в австрии"
+      ],
+      "wrong_answers": [
+        "россия",
+        "франция",
+        "италия"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "6a5ad5b499358d1322b9e79ae506d701",
+      "question": "Сколько свечей помещается в ханукальном светильнике (ханукии)?",
+      "answers": [
+        "9"
+      ],
+      "wrong_answers": [
+        "6",
+        "7",
+        "12"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "4080c6af82172126ff2e0d052cbbcffd",
+      "question": "Как называется волчок, с которым играют на Хануку?",
+      "answers": [
+        "дрейдл",
+        "севивон"
+      ],
+      "wrong_answers": [
+        "йо-йо",
+        "диаболо",
+        "кендама"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "cbafeeed98337b9de42b0528e4871cc4",
+      "question": "Какие жареные картофельные оладьи любят готовить на Хануку?",
+      "answers": [
+        "латкес",
+        "латке",
+        "латкесы"
+      ],
+      "wrong_answers": [
+        "вареники",
+        "чуррос",
+        "фалафель"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "b2fcd534ee7b5ab0aa5ca815a9d5218a",
+      "question": "Какие фрукты в Испании едят по двенадцать штук в новогоднюю полночь?",
+      "answers": [
+        "виноград",
+        "виноградины"
+      ],
+      "wrong_answers": [
+        "вишни",
+        "клубнику",
+        "инжир"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "0b5f50df2f7c1594cef96965d7b59f49",
+      "question": "Какой фастфуд стал в Японии популярным рождественским блюдом?",
+      "answers": [
+        "жареная курица",
+        "жареную курицу",
+        "kfc"
+      ],
+      "wrong_answers": [
+        "гамбургеры",
+        "пицца",
+        "хот-доги"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "d4212d9234550fbcbe02f2f3ff0bd1e5",
+      "question": "Какой высокий сладкий рождественский хлеб родом из Милана?",
+      "answers": [
+        "панеттоне"
+      ],
+      "wrong_answers": [
+        "фокачча",
+        "чиабатта",
+        "тирамису"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "32467a1f98609f136b9f94f06a1bd845",
+      "question": "Как называется традиционный немецкий рождественский кекс с сухофруктами?",
+      "answers": [
+        "штоллен"
+      ],
+      "wrong_answers": [
+        "брецель",
+        "штрудель",
+        "пумперникель"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "1d379f27433124035226d287a584c3ec",
+      "question": "Кто написал повесть «Рождественская песнь в прозе»?",
+      "answers": [
+        "чарлз диккенс",
+        "чарльз диккенс",
+        "диккенс"
+      ],
+      "wrong_answers": [
+        "марк твен",
+        "джейн остин",
+        "оскар уайльд"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "c6c5ad69da67b00f6955558d793aeab4",
+      "question": "Как зовут скрягу из «Рождественской песни» Диккенса?",
+      "answers": [
+        "эбенезер скрудж",
+        "скрудж"
+      ],
+      "wrong_answers": [
+        "оливер твист",
+        "боб крэтчит",
+        "дэвид копперфильд"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "89bb7f663bc4911c61546f6938cb44b6",
+      "question": "Какой дуэт выпустил хит «Last Christmas»?",
+      "answers": [
+        "wham!",
+        "wham",
+        "вэм"
+      ],
+      "wrong_answers": [
+        "pet shop boys",
+        "eurythmics",
+        "modern talking"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "aba228a0e153f87263beaf77f85bdf11",
+      "question": "Кто исполняет хит «All I Want for Christmas Is You»?",
+      "answers": [
+        "мэрайя кэри",
+        "mariah carey",
+        "кэри"
+      ],
+      "wrong_answers": [
+        "уитни хьюстон",
+        "селин дион",
+        "мадонна"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "887307517ca745436daee342e1a747d1",
+      "question": "Действие какого балета Чайковского происходит в канун Рождества?",
+      "answers": [
+        "щелкунчик"
+      ],
+      "wrong_answers": [
+        "лебединое озеро",
+        "спящая красавица",
+        "жизель"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "40253867210f03bb546f0bd4f9daf59b",
+      "question": "Как зовут весёлого снеговика из «Холодного сердца»?",
+      "answers": [
+        "олаф"
+      ],
+      "wrong_answers": [
+        "свен",
+        "кристофф",
+        "ханс"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "8d174261b8a165c4e7e67de8408c1106",
+      "question": "В какой из этих стран Рождество приходится на лето?",
+      "answers": [
+        "австралия",
+        "в австралии"
+      ],
+      "wrong_answers": [
+        "канада",
+        "япония",
+        "швеция"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "c6e19018155202a036882639bb675457",
+      "question": "В каком месяце в Северном полушарии самый короткий день в году?",
+      "answers": [
+        "декабрь",
+        "в декабре"
+      ],
+      "wrong_answers": [
+        "ноябрь",
+        "январь",
+        "февраль"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "677314f963be4e23b7fd0ef24fd6e623",
+      "question": "В каком городе в новогоднюю ночь опускается знаменитый шар на Таймс-сквер?",
+      "answers": [
+        "нью-йорк",
+        "в нью-йорке"
+      ],
+      "wrong_answers": [
+        "лас-вегас",
+        "чикаго",
+        "бостон"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "9934d82ff6a7bcf1a41be92faf11608e",
+      "question": "Какую шотландскую песню часто поют в новогоднюю полночь?",
+      "answers": [
+        "auld lang syne",
+        "олд лэнг сайн",
+        "старое доброе время"
+      ],
+      "wrong_answers": [
+        "scotland the brave",
+        "danny boy",
+        "greensleeves"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "069f3009ed4e9577ba2e751895e4ce9c",
+      "question": "Сколько блюд традиционно подают на литовский рождественский ужин Кучёс?",
+      "answers": [
+        "12"
+      ],
+      "wrong_answers": [
+        "7",
+        "9",
+        "15"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "94c5aca4622ebac57273385e37593a93",
+      "question": "В каком зимнем виде спорта лёд подметают щётками?",
+      "answers": [
+        "кёрлинг",
+        "керлинг"
+      ],
+      "wrong_answers": [
+        "биатлон",
+        "санный спорт",
+        "скелетон"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "d80f5b0e7a218748820ee2ee13baaf05",
+      "question": "Какое из этих животных зимой одевается в белый мех?",
+      "answers": [
+        "песец",
+        "полярная лисица"
+      ],
+      "wrong_answers": [
+        "рыжая белка",
+        "барсук",
+        "бурый медведь"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 700,
+      "language": "ru"
+    },
+    {
+      "id": "9d0aa48e0e43db74f23af33469fac8dc",
+      "question": "Сколько йольских парней навещают детей по исландской традиции?",
+      "answers": [
+        "13"
+      ],
+      "wrong_answers": [
+        "3",
+        "7",
+        "24"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "ru"
+    },
+    {
+      "id": "2720631eb3c690d9a8417f29ac46875d",
+      "question": "Кто в Италии в ночь перед Богоявлением летает на метле и разносит подарки?",
+      "answers": [
+        "бефана",
+        "ла бефана"
+      ],
+      "wrong_answers": [
+        "стрега нона",
+        "баба-яга",
+        "перхта"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "ru"
+    },
+    {
+      "id": "c398b0dc2bb1b1fc0d9d6689a623a52e",
+      "question": "Какое рогатое существо из альпийского фольклора пугает непослушных детей?",
+      "answers": [
+        "крампус"
+      ],
+      "wrong_answers": [
+        "йети",
+        "тролль",
+        "минотавр"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "ru"
+    },
+    {
+      "id": "834db6d58a7116aa63dc25f639816418",
+      "question": "Кто написал песню «Jingle Bells»?",
+      "answers": [
+        "джеймс пьерпонт",
+        "пьерпонт",
+        "james pierpont"
+      ],
+      "wrong_answers": [
+        "стивен фостер",
+        "джон филип суза",
+        "скотт джоплин"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "ru"
+    },
+    {
+      "id": "ced6427d9d3354edb8a8efc819f860c9",
+      "question": "Кто написал песню «White Christmas»?",
+      "answers": [
+        "ирвинг берлин",
+        "берлин",
+        "irving berlin"
+      ],
+      "wrong_answers": [
+        "коул портер",
+        "джордж гершвин",
+        "бинг кросби"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "ru"
+    },
+    {
+      "id": "97a98910fc3678902f64452618277577",
+      "question": "Какой шведский город известен гигантским рождественским козлом из соломы?",
+      "answers": [
+        "евле",
+        "gävle",
+        "gavle"
+      ],
+      "wrong_answers": [
+        "уппсала",
+        "мальмё",
+        "кируна"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "ru"
+    },
+    {
+      "id": "5acab2c4ac47eaa1efa608c2fe784428",
+      "question": "Какой фермер из Вермонта прославился фотографиями отдельных снежинок?",
+      "answers": [
+        "уилсон бентли",
+        "бентли",
+        "wilson bentley"
+      ],
+      "wrong_answers": [
+        "ансель адамс",
+        "джордж истмен",
+        "луи агассис"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "ru"
+    },
+    {
+      "id": "373774fae3307e48e07b1ae3ee99df69",
+      "question": "Какая из этих стран встречает Новый год раньше остальных?",
+      "answers": [
+        "кирибати"
+      ],
+      "wrong_answers": [
+        "япония",
+        "португалия",
+        "бразилия"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "ru"
+    },
+    {
+      "id": "7abff9b6265f746180884f95b51e6432",
+      "question": "Из какой страны родом пуансеттия, или «рождественская звезда»?",
+      "answers": [
+        "мексика",
+        "из мексики"
+      ],
+      "wrong_answers": [
+        "бразилия",
+        "индия",
+        "испания"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "ru"
+    },
+    {
+      "id": "66c2dcb7e6ea4da63cde39aaee887866",
+      "question": "Что означает еврейское слово «Ханука»?",
+      "answers": [
+        "освящение",
+        "обновление"
+      ],
+      "wrong_answers": [
+        "свет",
+        "чудо",
+        "свобода"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "ru"
+    },
+    {
+      "id": "270c1ad75c5dc87d67b5a4c191d39a17",
+      "question": "В какой стране канун Нового года называют «Хогманай»?",
+      "answers": [
+        "шотландия",
+        "в шотландии"
+      ],
+      "wrong_answers": [
+        "ирландия",
+        "уэльс",
+        "исландия"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "ru"
+    },
+    {
+      "id": "061856d920503c3eae54070cb1ac3c28",
+      "question": "Какую лапшу в Японии традиционно едят в новогоднюю ночь?",
+      "answers": [
+        "соба",
+        "гречневая лапша",
+        "тосикоси соба"
+      ],
+      "wrong_answers": [
+        "удон",
+        "рамен",
+        "сомэн"
+      ],
+      "category": "Winter Holidays",
+      "difficulty": "normal",
+      "points": 800,
+      "language": "ru"
     }
   ]
 }
